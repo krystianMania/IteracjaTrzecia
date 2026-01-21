@@ -1,0 +1,1 @@
+Book{title='Harry Potter', author='J.K Rowling', yearOfPublication=1997, genre='fantasy'}
